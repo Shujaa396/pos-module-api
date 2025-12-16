@@ -87,4 +87,3 @@ Removes an item or decreases quantity from cart.
 
 ---
 
-🟢 **Task 4 (Week 4): Completed Successfully**
